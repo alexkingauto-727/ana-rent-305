@@ -3,9 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Ana Rent 305 - Renta en Miami sin complicaciones. Servimos toda Miami-Dade y Broward County. Pet-friendly, aprobación ágil y propiedades verificadas." />
-  <title>Ana Rent 305 | Renta en Miami sin complicaciones</title>
-
+  <meta name="description" content="Florida Prime State | Majestic Realty Services. 26 años de experiencia en bienes raíces en Miami. Rentas en Hialeah, Hollywood, Miami y Miami Beach. (305) 607-2700" />
+  <title>Florida Prime State | Majestic Realty Services | Miami Rentals</title>
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -1261,6 +1260,176 @@
     /* ===========================
        SOCIAL PROOF / TESTIMONIALS
     =========================== */
+
+    /* ===== ABOUT SECTION
+    =========================== */
+    .about-section {
+      padding: 80px 0;
+      background: #fff;
+    }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 340px 1fr;
+      gap: 60px;
+      align-items: start;
+    }
+    .about-photo-wrapper {
+      position: relative;
+      display: inline-block;
+      width: 100%;
+    }
+    .about-photo {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 20px;
+      box-shadow: 0 20px 60px rgba(0,180,216,0.18);
+      display: block;
+      margin: 0 auto;
+      object-fit: cover;
+      aspect-ratio: 3/4;
+    }
+    .about-badge {
+      position: absolute;
+      bottom: -18px;
+      right: 10px;
+      background: var(--turquoise);
+      color: #fff;
+      border-radius: 14px;
+      padding: 12px 18px;
+      text-align: center;
+      box-shadow: 0 8px 24px rgba(0,180,216,0.35);
+    }
+    .about-badge-number {
+      display: block;
+      font-size: 2rem;
+      font-weight: 900;
+      line-height: 1;
+    }
+    .about-badge-text {
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      line-height: 1.3;
+    }
+    .about-contact-card {
+      display: flex;
+      gap: 10px;
+      margin-top: 32px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .about-contact-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.3s;
+      background: var(--dark);
+      color: #fff;
+      border: 2px solid var(--dark);
+    }
+    .about-contact-btn.wa {
+      background: #25D366;
+      border-color: #25D366;
+    }
+    .about-contact-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+    .about-company {
+      color: var(--turquoise);
+      font-weight: 700;
+      font-size: 1rem;
+      margin: 0 0 20px;
+      letter-spacing: 0.5px;
+    }
+    .about-specialties {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    .specialty-tag {
+      background: rgba(0,180,216,0.1);
+      color: var(--turquoise);
+      border: 1.5px solid rgba(0,180,216,0.3);
+      border-radius: 50px;
+      padding: 6px 16px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .about-bio {
+      margin-bottom: 28px;
+    }
+    .about-bio p {
+      color: #555;
+      line-height: 1.8;
+      margin-bottom: 12px;
+      font-size: 0.97rem;
+    }
+    .about-stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 24px;
+      background: var(--dark);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .about-stat {
+      text-align: center;
+    }
+    .about-stat-num {
+      display: block;
+      font-size: 1.3rem;
+      font-weight: 900;
+      color: var(--turquoise);
+      line-height: 1.1;
+    }
+    .about-stat-label {
+      font-size: 0.68rem;
+      color: #aaa;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-top: 4px;
+      display: block;
+    }
+    .about-languages {
+      display: flex;
+      gap: 10px;
+    }
+    .lang-badge {
+      background: #f0f9ff;
+      border: 1.5px solid #b3e5f5;
+      color: var(--dark);
+      border-radius: 50px;
+      padding: 8px 18px;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+    @media (max-width: 900px) {
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+      .about-photo {
+        max-width: 220px;
+      }
+      .about-stats {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* ===== TESTIMONIALS SECTION
+    =========================== */
     .testimonials-section {
       padding: 80px 0;
       background: var(--white);
@@ -2225,7 +2394,7 @@
       <div class="navbar-inner">
         <a href="#" class="logo">
           <div class="logo-icon"><i class="fa-solid fa-building"></i></div>
-          <span class="logo-text">Ana Rent <span>305</span></span>
+          <span class="logo-text">Florida <span>Prime State</span></span>
         </a>
 
         <ul class="nav-links">
@@ -2236,8 +2405,8 @@
         </ul>
 
         <div class="nav-cta">
-          <a href="tel:+17862779185" class="btn btn-secondary" style="padding:10px 20px; font-size:0.85rem;">
-            <i class="fa-solid fa-phone"></i> (786) 277-9185
+          <a href="tel:+13056072700" class="btn btn-secondary" style="padding:10px 20px; font-size:0.85rem;">
+            <i class="fa-solid fa-phone"></i> (305) 607-2700
           </a>
           <a href="#precalifica" class="btn btn-primary" style="padding:10px 20px; font-size:0.85rem;">
             Pre-Califica
@@ -2258,7 +2427,7 @@
     <a href="#nosotros" onclick="closeMobile()">Nosotros</a>
     <a href="#testimonios" onclick="closeMobile()">Testimonios</a>
     <a href="#contacto" onclick="closeMobile()">Contacto</a>
-    <a href="tel:+17862779185" class="btn btn-secondary">(786) 277-9185</a>
+    <a href="tel:+13056072700" class="btn btn-secondary">(305) 607-2700</a>
     <a href="#precalifica" class="btn btn-primary" onclick="closeMobile()">Pre-Califica Ahora</a>
   </div>
 
@@ -2275,7 +2444,7 @@
           Propiedades actualizadas en tiempo real
         </div>
         <h1>Renta en Miami <span class="highlight">sin complicaciones</span> y en tiempo récord.</h1>
-        <p class="hero-subtitle">Filtramos por tu crédito, presupuesto y mascotas. Encuentra hoy lo que otros verán mañana.</p>
+        <p class="hero-subtitle">Florida Prime State &mdash; 26 años de experiencia. Filtramos por tu crédito, presupuesto y mascotas. Encuentra hoy lo que otros verán mañana.</p>
         <div class="hero-actions">
           <a href="#propiedades" class="btn btn-primary">
             <i class="fa-solid fa-search"></i> Ver Propiedades Disponibles
@@ -2318,9 +2487,10 @@
             <div class="filter-select-wrapper">
               <select class="filter-select">
                 <option value="">All Areas</option>
+                <option>Hialeah</option>
+                <option>Hollywood</option>
                 <option>Miami</option>
-                <option>Miami-Dade County</option>
-                <option>Broward County</option>
+                <option>Miami Beach</option>
 
               </select>
             </div>
@@ -2363,9 +2533,9 @@
   <section class="value-section" id="nosotros">
     <div class="container">
       <div class="value-header fade-in">
-        <span class="section-tag">¿Por qué Ana Rent 305?</span>
+        <span class="section-tag">¿Por qué Florida Prime State?</span>
         <h2 class="section-title">Tu renta, sin el drama.</h2>
-        <p class="section-subtitle">Somos la plataforma de rentas más confiable de Miami. Aquí no hay anuncios fantasma, ni estafas, ni rechazos sorpresa.</p>
+        <p class="section-subtitle">Florida Prime State &mdash; con 26 años de experiencia en Miami, somos la plataforma de rentas más confiable. Aquí no hay anuncios fantasma, ni estafas, ni rechazos sorpresa.</p>
       </div>
       <div class="value-grid">
         <div class="value-card fade-in fade-in-delay-1">
@@ -2411,28 +2581,24 @@
 
       <div class="properties-grid">
 
-        <!-- Card 1 — REAL PROPERTY: 1400 NE 175 St, North Miami -->
-        <div class="property-card fade-in featured-card" id="prop-1400">
-          <div class="property-img-wrapper" style="position:relative;">
-            <img src="images/property_1400/card_hero.jpg" alt="Casa con piscina privada en North Miami" loading="lazy" />
-            <span class="property-badge badge-hot">🔑 Disponible Ya</span>
+        <!-- Card 1 -->
+        <div class="property-card fade-in">
+          <div class="property-img-wrapper">
+            <img src="images/prop1.jpg" alt="Apartamento moderno en Brickell Miami" loading="lazy" />
+            <span class="property-badge badge-new">Nuevo</span>
             <button class="property-fav" onclick="toggleFav(this)"><i class="fa-regular fa-heart"></i></button>
-            <button class="gallery-btn" onclick="openGallery()" title="Ver todas las fotos">
-              <i class="fa-solid fa-images"></i> <span>21 fotos</span>
-            </button>
           </div>
           <div class="property-body">
-            <div class="property-zone"><i class="fa-solid fa-location-dot"></i> North Miami, FL 33162</div>
-            <h3 class="property-name">1400 NE 175 St — Casa con Piscina Privada</h3>
-            <div class="property-address"><i class="fa-solid fa-map"></i> 1400 NE 175 St, North Miami FL 33162</div>
+            <div class="property-zone"><i class="fa-solid fa-location-dot"></i> Brickell, Miami</div>
+            <h3 class="property-name">Brickell Bay — Condo Moderno</h3>
             <div class="property-features">
-              <span class="property-feature"><i class="fa-solid fa-house"></i> Casa</span>
-              <span class="property-feature"><i class="fa-solid fa-water-ladder"></i> Piscina Privada</span>
-              <span class="property-feature"><i class="fa-solid fa-kitchen-set"></i> Cocina Renovada</span>
+              <span class="property-feature"><i class="fa-solid fa-bed"></i> 2 Rec.</span>
+              <span class="property-feature"><i class="fa-solid fa-bath"></i> 2 Baños</span>
+              <span class="property-feature"><i class="fa-solid fa-paw"></i> Pet Friendly</span>
             </div>
             <div class="property-footer">
               <div class="property-price">$3,200 <span>/ mes</span></div>
-              <a href="https://wa.me/17862779185?text=Hola%2C%20me%20interesa%20la%20propiedad%20en%201400%20NE%20175%20St%2C%20North%20Miami%20FL%2033162%20a%20%243%2C200%2Fmes" target="_blank" class="property-cta" style="text-decoration:none;display:inline-flex;align-items:center;gap:6px;"><i class="fa-brands fa-whatsapp"></i> Consultar</a>
+              <button class="property-cta">Ver más</button>
             </div>
           </div>
         </div>
@@ -2655,7 +2821,7 @@
             <div class="avail-mockup-header">
               <div class="avail-mockup-logo">
                 <i class="fa-solid fa-building"></i>
-                <span>Ana Rent <strong>305</strong> · Portal de Pagos</span>
+                <span>Florida Prime State <strong>Florida Prime State</strong> &middot; Portal de Pagos</span>
               </div>
               <span class="avail-badge-secure"><i class="fa-solid fa-lock"></i> Seguro</span>
             </div>
@@ -2712,6 +2878,74 @@
     </div>
   </section>
 
+  <!-- ===== ABOUT Florida Prime State ===== -->
+  <section class="about-section" id="nosotros">
+    <div class="container">
+      <div class="about-grid">
+        <!-- Photo Column -->
+        <div class="about-photo-col fade-in">
+          <div class="about-photo-wrapper">
+            <img src="images/agent_walfrido.jpg" alt="Florida Prime State — Majestic Realty Services" class="about-photo" />
+            <div class="about-badge">
+              <span class="about-badge-number">26</span>
+              <span class="about-badge-text">Years of<br>Experience</span>
+            </div>
+          </div>
+          <div class="about-contact-card">
+            <a href="tel:+13056072700" class="about-contact-btn">
+              <i class="fa-solid fa-phone"></i> (305) 607-2700
+            </a>
+            <a href="https://wa.me/13056072700?text=Hola%20Walfrido%2C%20quiero%20informaci%C3%B3n%20sobre%20bienes%20ra%C3%ADces" target="_blank" class="about-contact-btn wa">
+              <i class="fa-brands fa-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+        </div>
+        <!-- Content Column -->
+        <div class="about-content-col fade-in fade-in-delay-1">
+          <span class="section-tag">Sobre Mí</span>
+          <h2 class="section-title" style="text-align:left;">Florida Prime State</h2>
+          <p class="about-company">Majestic Realty Services &mdash; Broker Associate</p>
+          <!-- Specialties -->
+          <div class="about-specialties">
+            <span class="specialty-tag"><i class="fa-solid fa-building"></i> Property Management</span>
+            <span class="specialty-tag"><i class="fa-solid fa-handshake"></i> Buyer's Agent</span>
+            <span class="specialty-tag"><i class="fa-solid fa-tag"></i> Seller's Agent</span>
+          </div>
+          <!-- Bio -->
+          <div class="about-bio">
+            <p>Real Estate is about satisfying a consumer's needs — whether clients are buying, selling, or leasing. <strong>No real estate transaction is too small, too big, or impossible</strong> when I assist my clients.</p>
+            <p>I have a list of satisfied clients in every field of Real Estate, both <strong>residential and commercial</strong>, as well as land purchases. I also do <strong>property management for investors</strong> — domestic and foreign.</p>
+            <p>I am fluent in <strong>English and Spanish</strong> — reading, writing, and speaking — and I am computer-oriented, handling most programs with ease.</p>
+          </div>
+          <!-- Stats Row -->
+          <div class="about-stats">
+            <div class="about-stat">
+              <span class="about-stat-num">26+</span>
+              <span class="about-stat-label">Years Experience</span>
+            </div>
+            <div class="about-stat">
+              <span class="about-stat-num">2</span>
+              <span class="about-stat-label">Languages</span>
+            </div>
+            <div class="about-stat">
+              <span class="about-stat-num">100%</span>
+              <span class="about-stat-label">Committed</span>
+            </div>
+            <div class="about-stat">
+              <span class="about-stat-num">Res+Com</span>
+              <span class="about-stat-label">Residential &amp; Commercial</span>
+            </div>
+          </div>
+          <!-- Languages -->
+          <div class="about-languages">
+            <span class="lang-badge">🇺🇸 English</span>
+            <span class="lang-badge">🇪🇸 Español</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="testimonials-section" id="testimonios">
     <div class="container">
       <div class="testimonials-header fade-in">
@@ -2724,7 +2958,7 @@
         <div class="testimonial-card fade-in">
           <div class="testimonial-quote">"</div>
           <div class="testimonial-stars">★★★★★</div>
-          <p class="testimonial-text">Gracias a Ana Rent 305 encontré mi apto en Edgewater en solo 3 días después de semanas de rechazos. El equipo me ayudó a preparar mi carpeta y al primer intento fui aprobado.</p>
+          <p class="testimonial-text">Gracias a Florida Prime State encontré mi apto en Edgewater en solo 3 días después de semanas de rechazos. El equipo me ayudó a preparar mi carpeta y al primer intento fui aprobado.</p>
           <div class="testimonial-author">
             <div class="testimonial-avatar avatar-blue">JP</div>
             <div>
@@ -2737,7 +2971,7 @@
         <div class="testimonial-card fade-in fade-in-delay-1">
           <div class="testimonial-quote">"</div>
           <div class="testimonial-stars">★★★★★</div>
-          <p class="testimonial-text">Llegué de Venezuela sin historial crediticio en EE.UU. Pensé que sería imposible rentar en Brickell. Ana Rent 305 me guió en todo el proceso y hoy vivo en el edificio de mis sueños.</p>
+          <p class="testimonial-text">Llegué de Venezuela sin historial crediticio en EE.UU. Pensé que sería imposible rentar en Brickell. Florida Prime State me guió en todo el proceso y hoy vivo en el edificio de mis sueños.</p>
           <div class="testimonial-author">
             <div class="testimonial-avatar avatar-green">MR</div>
             <div>
@@ -2750,7 +2984,7 @@
         <div class="testimonial-card fade-in fade-in-delay-2">
           <div class="testimonial-quote">"</div>
           <div class="testimonial-stars">★★★★★</div>
-          <p class="testimonial-text">Tengo dos perros grandes y siempre me rechazaban. Con Ana Rent 305 encontré un apartamento pet-friendly en Doral con piscina y a un precio increíble. ¡100% recomendado!</p>
+          <p class="testimonial-text">Tengo dos perros grandes y siempre me rechazaban. Con Florida Prime State encontré un apartamento pet-friendly en Doral con piscina y a un precio increíble. ¡100% recomendado!</p>
           <div class="testimonial-author">
             <div class="testimonial-avatar avatar-purple">CG</div>
             <div>
@@ -2811,7 +3045,7 @@
             </div>
             <div class="filter-field" style="margin-bottom: 14px;">
               <label class="filter-label">Teléfono / WhatsApp</label>
-              <input type="tel" class="filter-input" placeholder="+1 (786) 277-9185" required />
+              <input type="tel" class="filter-input" placeholder="+1 (305) 607-2700" required />
             </div>
             <div class="filter-field" style="margin-bottom: 14px;">
               <label class="filter-label">Email</label>
@@ -2822,9 +3056,10 @@
                 <label class="filter-label">Zona preferida</label>
                 <div class="filter-select-wrapper">
                   <select class="filter-select">
+                    <option>Hialeah</option>
+                    <option>Hollywood</option>
                     <option>Miami</option>
-                    <option>Miami-Dade County</option>
-                    <option>Broward County</option>
+                    <option>Miami Beach</option>
                     <option>Other</option>
                   </select>
                 </div>
@@ -2871,7 +3106,7 @@
             <div class="leadmagnet-perk"><i class="fa-solid fa-circle-check"></i> Asesor personal disponible por WhatsApp</div>
             <div class="leadmagnet-perk"><i class="fa-solid fa-circle-check"></i> Ofertas exclusivas y descuentos de primer mes</div>
           </div>
-          <a href="https://wa.me/17862779185?text=Hola%2C%20quiero%20unirme%20al%20grupo%20VIP%20de%20Ana%20Rent%20305" target="_blank" class="btn btn-whatsapp">
+          <a href="https://wa.me/13056072700?text=Hola%2C%20quiero%20unirme%20al%20grupo%20VIP%20de%20Florida%20Prime%20State" target="_blank" class="btn btn-whatsapp">
             <i class="fa-brands fa-whatsapp"></i> Unirme al Grupo VIP Ahora
           </a>
           <p style="font-size: 0.82rem; color: rgba(255,255,255,0.5); margin-top: 12px;">
@@ -2884,12 +3119,12 @@
             <div class="wa-header">
               <div class="wa-avatar"><i class="fa-brands fa-whatsapp"></i></div>
               <div>
-                <div class="wa-name">Ana Rent 305 VIP 🏠</div>
+                <div class="wa-name">Florida Prime State VIP 🏠</div>
                 <div class="wa-status">● 850 miembros</div>
               </div>
             </div>
             <div class="wa-message">
-              🔑 <strong>DISPONIBLE YA:</strong> Casa con Piscina Privada — 1400 NE 175 St, North Miami FL 33162. $3,200/mes. Cocina renovada. ¿Interesados?
+              🏠 <strong>NUEVO:</strong> 2/2 en Brickell, $3,200/mes. Piso 18, vista al mar. Pet-friendly. ¿Interesados?
               <div class="wa-time">Hace 2 min</div>
             </div>
             <div class="wa-message sent">
@@ -2897,7 +3132,9 @@
               <div class="wa-time">Hace 1 min</div>
             </div>
             <div class="wa-message">
-              📸 21 fotos disponibles en anarent305.com. Llama o escribe al (786) 277-9185 para agendar visita. ¡Miembros VIP tienen prioridad! 🎉
+              📸 Fotos disponibles en (305) 607-2700. Llama o escribe al (305) 607-2700 para agendar visita. ¡Miembros VIP tienen prioridad! 🎉
+              
+              <div style="font-size:0.7rem;color:#aaa;margin-top:4px;">Florida Prime State | Majestic Realty Services</div>
               <div class="wa-time">Ahora</div>
             </div>
           </div>
@@ -2915,9 +3152,16 @@
         <div class="footer-brand">
           <a href="#" class="logo">
             <div class="logo-icon"><i class="fa-solid fa-building"></i></div>
-            <span class="logo-text">Ana Rent <span>305</span></span>
+            <span class="logo-text">Florida <span>Prime State</span></span>
           </a>
-          <p>La plataforma de rentas más confiable de Miami. Conectamos familias con su hogar ideal, sin complicaciones y en tiempo récord.</p>
+          <div style="display:flex;align-items:center;gap:14px;margin:12px 0 8px;">
+            <img src="images/agent_walfrido.jpg" alt="Florida Prime State" style="width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid #00B4D8;">
+            <div>
+              <p style="font-size:0.85rem;color:#00B4D8;font-weight:700;letter-spacing:1px;margin:0 0 2px;">MAJESTIC REALTY SERVICES</p>
+              <p style="font-size:0.78rem;color:#aaa;margin:0;">26 Years of Experience in Miami Real Estate</p>
+            </div>
+          </div>
+          <p>Con <strong>26 años de experiencia</strong> en bienes raíces en Miami, Florida Prime State conectan familias con su hogar ideal en Hialeah, Hollywood, Miami y Miami Beach.</p>
           <div class="footer-social">
             <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
             <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
@@ -2930,9 +3174,10 @@
         <div class="footer-col">
           <h4>Areas Served</h4>
             <ul>
+              <li><a href="#">Hialeah</a></li>
+              <li><a href="#">Hollywood</a></li>
               <li><a href="#">Miami</a></li>
-              <li><a href="#">Miami-Dade County</a></li>
-              <li><a href="#">Broward County</a></li>
+              <li><a href="#">Miami Beach</a></li>
           </ul>
         </div>
 
@@ -2950,11 +3195,10 @@
         <div class="footer-col">
           <h4>Contacto</h4>
           <ul>
-            <li><a href="tel:+17862779185"><i class="fa-solid fa-phone" style="margin-right:6px;"></i>(786) 277-9185 Mobile</a></li>
-            <li><a href="mailto:info@rent305.com"><i class="fa-solid fa-envelope" style="margin-right:6px;"></i>info@rent305.com</a></li>
-            <li><a href="https://maps.google.com/?q=18205+Biscayne+Blvd+Suite+2205+Aventura+FL+33160" target="_blank"><i class="fa-solid fa-location-dot" style="margin-right:6px;"></i>18205 Biscayne Blvd., Suite 2205, Aventura, FL 33160</a></li>
-            <li><a href="https://wa.me/17862779185?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20rentas%20en%20Miami%20con%20Ana%20Rent%20305" target="_blank"><i class="fa-brands fa-whatsapp" style="margin-right:6px;"></i>WhatsApp: (786) 277-9185</a></li>
-            <li><i class="fa-solid fa-building-columns" style="margin-right:6px; color:var(--turquoise);"></i>Beachfront Realty Inc — Broker</li>
+            <li><a href="tel:+13056072700"><i class="fa-solid fa-phone" style="margin-right:6px;"></i>(305) 607-2700 Mobile</a></li>
+            <li><a href="mailto:floridamarket123@gmail.com"><i class="fa-solid fa-envelope" style="margin-right:6px;"></i>floridamarket123@gmail.com</a></li>
+            <li><a href="https://maps.google.com/?q=6330+NW+111+Terr+Hialeah+FL+33012" target="_blank"><i class="fa-solid fa-location-dot" style="margin-right:6px;"></i>6330 NW 111 Terr, Hialeah, FL 33012</a></li>
+            <li><a href="https://wa.me/13056072700?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20rentas%20en%20Miami%20con%20Florida%20Prime%20State" target="_blank"><i class="fa-brands fa-whatsapp" style="margin-right:6px;"></i>WhatsApp: (305) 607-2700</a></li>
           </ul>
         </div>
       </div>
@@ -2962,12 +3206,12 @@
       <!-- Legal notice strip above footer-bottom -->
       <div style="border-top: 1px solid rgba(255,255,255,0.06); padding: 20px 0 0; margin-bottom: 20px;">
         <p style="font-size:0.78rem; color:rgba(255,255,255,0.28); line-height:1.65; max-width:860px;">
-          <strong style="color:rgba(255,255,255,0.45);">Aviso Legal:</strong> Ana Rent 305 es una plataforma de marketing e intermediación informativa. No somos propietarios ni administradores de todas las propiedades listadas. La información sobre precios, disponibilidad y políticas de mascotas se considera confiable al momento de su publicación, pero no está garantizada. El usuario debe verificar los términos finales antes de realizar cualquier pago. En cumplimiento con la <em>Fair Housing Act</em>, no discriminamos por raza, color, religión, sexo, discapacidad, estado familiar u origen nacional.
+          <strong style="color:rgba(255,255,255,0.45);">Aviso Legal:</strong> Florida Prime State es una plataforma de marketing e intermediación informativa. No somos propietarios ni administradores de todas las propiedades listadas. La información sobre precios, disponibilidad y políticas de mascotas se considera confiable al momento de su publicación, pero no está garantizada. El usuario debe verificar los términos finales antes de realizar cualquier pago. En cumplimiento con la <em>Fair Housing Act</em>, no discriminamos por raza, color, religión, sexo, discapacidad, estado familiar u origen nacional.
         </p>
       </div>
 
       <div class="footer-bottom">
-        <p>© 2025 Ana Rent 305 | Beachfront Realty Inc — Broker. Todos los derechos reservados. Licencia de Bienes Raíces FL #BK-123456</p>
+        <p>© 2025 Florida Prime State | Majestic Realty Services — 26 Years of Experience. Todos los derechos reservados.</p>
         <div class="footer-legal">
           <a href="#" onclick="openModal('modalTerminos'); return false;">Términos de Uso</a>
           <a href="#" onclick="openModal('modalPrivacidad'); return false;">Privacidad</a>
@@ -2978,7 +3222,7 @@
   </footer>
 
   <!-- Floating WhatsApp -->
-  <a href="https://wa.me/17862779185?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20rentas%20en%20Miami%20con%20Ana%20Rent%20305" target="_blank" class="float-wa" aria-label="WhatsApp">
+  <a href="https://wa.me/13056072700?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20rentas%20en%20Miami%20con%20Florida%20Prime%20State" target="_blank" class="float-wa" aria-label="WhatsApp">
     <i class="fa-brands fa-whatsapp"></i>
   </a>
 
@@ -3004,7 +3248,7 @@
           <div class="legal-section-number">01</div>
           <div class="legal-section-content">
             <h3>Naturaleza del Servicio</h3>
-            <p>Ana Rent 305 es una plataforma de marketing e intermediación informativa. No somos dueños ni administradores de todas las propiedades listadas, ni garantizamos la aprobación final del inquilino por parte de los propietarios o las Asociaciones de Condominios (HOA). Nuestra función es facilitar el contacto entre usuarios interesados y propietarios o agentes autorizados.</p>
+            <p>Florida Prime State es una plataforma de marketing e intermediación informativa. No somos dueños ni administradores de todas las propiedades listadas, ni garantizamos la aprobación final del inquilino por parte de los propietarios o las Asociaciones de Condominios (HOA). Nuestra función es facilitar el contacto entre usuarios interesados y propietarios o agentes autorizados.</p>
           </div>
         </div>
 
@@ -3020,7 +3264,7 @@
           <div class="legal-section-number">03</div>
           <div class="legal-section-content">
             <h3>Política de Vivienda Justa <span class="legal-badge">Fair Housing Act</span></h3>
-            <p>En cumplimiento con la <em>Fair Housing Act</em> federal, Ana Rent 305 no discrimina a ninguna persona por motivos de <strong>raza, color, religión, sexo, discapacidad, estado familiar u origen nacional</strong>. Todos los usuarios tienen el mismo derecho a acceder a la información de vivienda disponible en nuestra plataforma, en igualdad de condiciones y sin distinción alguna.</p>
+            <p>En cumplimiento con la <em>Fair Housing Act</em> federal, Florida Prime State no discrimina a ninguna persona por motivos de <strong>raza, color, religión, sexo, discapacidad, estado familiar u origen nacional</strong>. Todos los usuarios tienen el mismo derecho a acceder a la información de vivienda disponible en nuestra plataforma, en igualdad de condiciones y sin distinción alguna.</p>
           </div>
         </div>
 
@@ -3028,7 +3272,7 @@
           <div class="legal-section-number">04</div>
           <div class="legal-section-content">
             <h3>Limitación de Responsabilidad</h3>
-            <p>Ana Rent 305 no se hace responsable por:</p>
+            <p>Florida Prime State no se hace responsable por:</p>
             <ul class="legal-list">
               <li><i class="fa-solid fa-triangle-exclamation"></i> Estafas realizadas por terceros ajenos a nuestra verificación directa.</li>
               <li><i class="fa-solid fa-triangle-exclamation"></i> Retrasos en los procesos de aprobación de las Asociaciones de Condominios (HOA).</li>
@@ -3042,13 +3286,13 @@
           <div class="legal-section-number">05</div>
           <div class="legal-section-content">
             <h3>Verificación de Datos <em>(Background Check)</em></h3>
-            <p>Al utilizar nuestros formularios de pre-calificación, el usuario acepta que la información proporcionada es verídica y autoriza a Ana Rent 305 a utilizar dichos datos con el <strong>único fin</strong> de pre-calificar su perfil y facilitar el contacto con propietarios o agentes autorizados. Ana Rent 305 no vende, alquila ni comparte información personal con terceros con fines comerciales ajenos a este propósito.</p>
+            <p>Al utilizar nuestros formularios de pre-calificación, el usuario acepta que la información proporcionada es verídica y autoriza a Florida Prime State a utilizar dichos datos con el <strong>único fin</strong> de pre-calificar su perfil y facilitar el contacto con propietarios o agentes autorizados. Florida Prime State no vende, alquila ni comparte información personal con terceros con fines comerciales ajenos a este propósito.</p>
           </div>
         </div>
 
         <div class="legal-footer-note">
           <i class="fa-solid fa-scale-balanced"></i>
-          <p>Este aviso legal fue actualizado en <strong>enero de 2025</strong>. Para consultas legales, contáctenos en <a href="mailto:legal@rent305.com">legal@rent305.com</a>. Beachfront Realty Inc — Broker. Licencia de Bienes Raíces FL #BK-123456.</p>
+          <p>Este aviso legal fue actualizado en <strong>enero de 2025</strong>. Para consultas legales, contáctenos en <a href="mailto:floridamarket123@gmail.com">floridamarket123@gmail.com</a>.Licencia de Bienes Raíces FL #BK-123456.</p>
         </div>
 
       </div>
@@ -3077,7 +3321,7 @@
           <div class="legal-section-number">01</div>
           <div class="legal-section-content">
             <h3>Datos que Recopilamos</h3>
-            <p>Ana Rent 305 recopila únicamente la información que usted nos proporciona voluntariamente a través de nuestros formularios: nombre, apellido, número de teléfono, correo electrónico, zona de preferencia y presupuesto. No recopilamos datos sensibles como número de seguro social o información bancaria a través de este sitio web.</p>
+            <p>Florida Prime State recopila únicamente la información que usted nos proporciona voluntariamente a través de nuestros formularios: nombre, apellido, número de teléfono, correo electrónico, zona de preferencia y presupuesto. No recopilamos datos sensibles como número de seguro social o información bancaria a través de este sitio web.</p>
           </div>
         </div>
         <div class="legal-section">
@@ -3091,7 +3335,7 @@
           <div class="legal-section-number">03</div>
           <div class="legal-section-content">
             <h3>Sus Derechos</h3>
-            <p>Usted tiene derecho a solicitar en cualquier momento el acceso, rectificación o eliminación de sus datos personales. Para ejercer estos derechos, contáctenos en <a href="mailto:privacidad@rent305.com" style="color:var(--turquoise);">privacidad@rent305.com</a>. Procesaremos su solicitud en un plazo máximo de 30 días hábiles.</p>
+            <p>Usted tiene derecho a solicitar en cualquier momento el acceso, rectificación o eliminación de sus datos personales. Para ejercer estos derechos, contáctenos en <a href="mailto:floridamarket123@gmail.com" style="color:var(--turquoise);">floridamarket123@gmail.com</a>. Procesaremos su solicitud en un plazo máximo de 30 días hábiles.</p>
           </div>
         </div>
         <div class="legal-footer-note">
@@ -3124,14 +3368,14 @@
           <i class="fa-solid fa-house-circle-check"></i>
           <div>
             <strong>Equal Housing Opportunity</strong>
-            <p>Ana Rent 305 opera en cumplimiento total con la Fair Housing Act federal de los Estados Unidos.</p>
+            <p>Florida Prime State opera en cumplimiento total con la Fair Housing Act federal de los Estados Unidos.</p>
           </div>
         </div>
         <div class="legal-section">
           <div class="legal-section-number">01</div>
           <div class="legal-section-content">
             <h3>Compromiso de No Discriminación</h3>
-            <p>En cumplimiento con la <em>Fair Housing Act</em> (42 U.S.C. §§ 3601–3619), Ana Rent 305 no discrimina a ninguna persona en la venta, renta o financiamiento de vivienda por motivos de:</p>
+            <p>En cumplimiento con la <em>Fair Housing Act</em> (42 U.S.C. §§ 3601–3619), Florida Prime State no discrimina a ninguna persona en la venta, renta o financiamiento de vivienda por motivos de:</p>
             <ul class="legal-list legal-list-grid">
               <li><i class="fa-solid fa-circle-check" style="color:#4ADE80"></i> Raza o color</li>
               <li><i class="fa-solid fa-circle-check" style="color:#4ADE80"></i> Religión</li>
@@ -3151,7 +3395,7 @@
         </div>
         <div class="legal-footer-note">
           <i class="fa-solid fa-gavel"></i>
-          <p>Para reportar una posible violación dentro de nuestra plataforma, contáctenos en <a href="mailto:legal@rent305.com" style="color:var(--turquoise);">legal@rent305.com</a>.</p>
+          <p>Para reportar una posible violación dentro de nuestra plataforma, contáctenos en <a href="mailto:floridamarket123@gmail.com" style="color:var(--turquoise);">floridamarket123@gmail.com</a>.</p>
         </div>
       </div>
       <div class="legal-modal-footer">
@@ -3365,93 +3609,6 @@
     });
   </script>
 
-  <!-- ===========================
-       PHOTO GALLERY MODAL
-  =========================== -->
-  <div class="gallery-modal-overlay" id="galleryModal" role="dialog" aria-modal="true" aria-label="Galería de fotos">
 
-    <div class="gallery-header">
-      <div>
-        <h3><i class="fa-solid fa-images"></i> &nbsp;1400 NE 175 St — North Miami FL 33162</h3>
-        <p>Casa con Piscina Privada &nbsp;·&nbsp; $3,200/mes &nbsp;·&nbsp; 21 fotos &nbsp;·&nbsp; MLS A11735479</p>
-      </div>
-      <button class="gallery-close" onclick="closeGallery()" aria-label="Cerrar galería">&times;</button>
-    </div>
-
-    <div class="gallery-main">
-      <button class="gallery-nav prev" onclick="galleryPrev()" aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
-      <img class="gallery-main-img" id="galleryMainImg" src="" alt="Foto de la propiedad" />
-      <button class="gallery-nav next" onclick="galleryNext()" aria-label="Siguiente"><i class="fa-solid fa-chevron-right"></i></button>
-    </div>
-
-    <div class="gallery-counter" id="galleryCounter">1 / 21</div>
-
-    <div class="gallery-thumbs" id="galleryThumbs"></div>
-
-    <div style="padding-bottom:16px;">
-      <a href="https://wa.me/17862779185?text=Hola%2C%20me%20interesa%20la%20propiedad%20en%201400%20NE%20175%20St%2C%20North%20Miami%20FL%2033162%20a%20%243%2C200%2Fmes" target="_blank" class="btn btn-primary" style="font-size:0.95rem;padding:14px 32px;">
-        <i class="fa-brands fa-whatsapp"></i> &nbsp;Consultar por WhatsApp &mdash; (786) 277-9185
-      </a>
-    </div>
-  </div>
-
-  <script>
-    // ── Gallery Logic ──────────────────────────────────────────────
-    const galleryPhotos = Array.from({length: 21}, (_, i) => `images/property_1400/photo_${String(i+1).padStart(2,'0')}.jpg`);
-    let currentPhoto = 0;
-
-    function openGallery(startIdx = 0) {
-      currentPhoto = startIdx;
-      const overlay = document.getElementById('galleryModal');
-      overlay.classList.add('open');
-      document.body.style.overflow = 'hidden';
-      buildThumbs();
-      setMainPhoto(currentPhoto);
-    }
-
-    function closeGallery() {
-      document.getElementById('galleryModal').classList.remove('open');
-      document.body.style.overflow = '';
-    }
-
-    function buildThumbs() {
-      const strip = document.getElementById('galleryThumbs');
-      strip.innerHTML = '';
-      galleryPhotos.forEach((src, i) => {
-        const img = document.createElement('img');
-        img.src = src;
-        img.alt = `Foto ${i+1}`;
-        img.className = 'gallery-thumb' + (i === currentPhoto ? ' active' : '');
-        img.onclick = () => setMainPhoto(i);
-        strip.appendChild(img);
-      });
-    }
-
-    function setMainPhoto(idx) {
-      currentPhoto = idx;
-      document.getElementById('galleryMainImg').src = galleryPhotos[idx];
-      document.getElementById('galleryCounter').textContent = `${idx + 1} / ${galleryPhotos.length}`;
-      document.querySelectorAll('.gallery-thumb').forEach((t, i) => {
-        t.classList.toggle('active', i === idx);
-      });
-      // Scroll thumb into view
-      const strip = document.getElementById('galleryThumbs');
-      const thumb = strip.children[idx];
-      if (thumb) thumb.scrollIntoView({behavior:'smooth', block:'nearest', inline:'center'});
-    }
-
-    function galleryNext() {
-      setMainPhoto((currentPhoto + 1) % galleryPhotos.length);
-    }
-
-    function galleryPrev() {
-      setMainPhoto((currentPhoto - 1 + galleryPhotos.length) % galleryPhotos.length);
-    }
-
-    // Close on backdrop click
-    document.getElementById('galleryModal').addEventListener('click', function(e) {
-      if (e.target === this) closeGallery();
-    });
-  </script>
 </body>
 </html>
